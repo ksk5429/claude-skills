@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "claude-skills: agent skills for geotechnical and structural engineering research"
+type: software
+authors:
+  - family-names: "Kim"
+    given-names: "Kyeong Sun"
+license: MIT
+repository-code: "https://github.com/ksk5429/claude-skills"
