@@ -11,9 +11,9 @@ Each skill is a folder `skills/<name>/` with a `SKILL.md` (YAML front matter: `n
 | uncertainty-and-units | K-Dense (MIT) | units with pint, GUM uncertainty propagation and budgets, plausibility checks |
 | statistical-power | K-Dense (MIT) | sample size and power, closed form and by simulation |
 | experimental-design | K-Dense (MIT) | test matrices, randomisation, blocking, factorial designs |
-| pymc | K-Dense (MIT) | Bayesian calibration, hierarchical models, MCMC diagnostics |
-| statsmodels | K-Dense (MIT) | regression, GLM, mixed models, ARIMA/SARIMAX, diagnostics |
-| sympy | K-Dense (MIT) | symbolic derivations, linear algebra, code generation |
+| pymc | K-Dense (Apache-2.0) | Bayesian calibration, hierarchical models, MCMC diagnostics |
+| statsmodels | K-Dense (BSD-3-Clause) | regression, GLM, mixed models, ARIMA/SARIMAX, diagnostics |
+| sympy | K-Dense (BSD-3-Clause) | symbolic derivations, linear algebra, code generation |
 
 Skills written for this collection will be added here, each with its tests.
 
