@@ -9,7 +9,7 @@ Each skill is a folder `skills/<name>/` with a `SKILL.md` (YAML front matter: `n
 | | |
 |---|---|
 | Stage | Six imported skills; none written for this collection yet |
-| Works today | The six are identical to the current upstream version (21 Dec 2026). Upstream's own tests ran on these copies: 312 passed, 1 skipped, 1 failed because Windows has no file mode 0600 (statsmodels with `PYTHONUTF8=1`) |
+| Works today | The six are identical to the current upstream version (21 Dec 2026). Upstream's own tests ran on these copies: 312 passed, 1 skipped, 1 failed because Windows has no file mode 0600 (statsmodels with `PYTHONUTF8=1`). Five known-answer tests in `tests/` check the scripts of three skills on every push (Python 3.12 and 3.14) |
 | Not yet | No skill for digital twins, image correlation, modal analysis or state estimation. The upstream tests are not part of this repository |
 | Last checked | 25 Dec 2026, by an AI agent (Windows, Python 3.12, pymc 6.3.2, statsmodels 0.15.0, sympy 1.14.0, pint 0.26.1); no person has checked this |
 
@@ -34,7 +34,7 @@ Skills written for this collection will be added here, each with its tests.
 ## Rules for contributions
 
 - Every number a skill prints traces to a file and the code that produced it.
-- Scripts ship with a known-answer test: recover known parameters from simulated data.
+- Scripts ship with a known-answer test: recover known parameters from simulated data. Run them with `python -m unittest discover tests`.
 - No credentials, private data, local paths or project-internal names in this repository.
 
 ## Licence
