@@ -4,6 +4,15 @@ Agent skills for geotechnical and structural engineering research: digital twins
 
 Each skill is a folder `skills/<name>/` with a `SKILL.md` (YAML front matter: `name`, `description`) and optional `scripts/`, `references/` and `assets/`.
 
+## Status
+
+| | |
+|---|---|
+| Stage | Six imported skills; none written for this collection yet |
+| Works today | The six are identical to the current upstream version (21 Dec 2026). Upstream's own tests ran on these copies: 312 passed, 1 skipped, 1 failed because Windows has no file mode 0600 (statsmodels with `PYTHONUTF8=1`) |
+| Not yet | No skill for digital twins, image correlation, modal analysis or state estimation. The upstream tests are not part of this repository |
+| Last checked | 25 Dec 2026, by an AI agent (Windows, Python 3.12, pymc 6.3.2, statsmodels 0.15.0, sympy 1.14.0, pint 0.26.1); no person has checked this |
+
 ## Skills
 
 | Skill | Origin | Use |
@@ -30,4 +39,4 @@ Skills written for this collection will be added here, each with its tests.
 
 ## Licence
 
-Original skills: MIT (`LICENSE`). Imported skills keep their own licence file; see `THIRD_PARTY.md`.
+Original skills: MIT (`LICENSE`). Imported skills: the licence named in the `license` field of each `SKILL.md`, listed in `THIRD_PARTY.md`. The `LICENSE.md` in each folder is the MIT licence of the upstream repository.
