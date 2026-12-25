@@ -34,7 +34,7 @@ Skills written for this collection will be added here, each with its tests.
 ## Rules for contributions
 
 - Every number a skill prints traces to a file and the code that produced it.
-- Scripts ship with a known-answer test: recover known parameters from simulated data. Run them with `python -m unittest discover tests`.
+- Scripts ship with a known-answer test: recover known parameters from simulated data. Run them with `python -m unittest discover tests`, after `pip install numpy scipy pandas statsmodels pint uncertainties pydoe`.
 - No credentials, private data, local paths or project-internal names in this repository.
 
 ## Licence
